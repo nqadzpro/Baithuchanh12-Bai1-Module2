@@ -1,0 +1,1 @@
+Sau khi refactor, phương thức calculatePrice() đã giảm đáng kể độ phức tạp luồng điều khiển. Phiên bản Legacy chứa rất nhiều khối if-else lồng nhau khiến Cyclomatic Complexity ước tính khoảng 10. Sau khi áp dụng Guard Clauses, tách logic theo từng bước và sử dụng switch expression, Cyclomatic Complexity đã giảm xuống khoảng 7.
